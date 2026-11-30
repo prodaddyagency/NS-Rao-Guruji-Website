@@ -1,0 +1,2 @@
+style.css = all design of the NS Rao Guruji website: colours (top :root block), fonts, layout, mobile view.
+  
