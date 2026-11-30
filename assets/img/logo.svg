@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t">
+  <title id="t">Pandith NS Rao Guruji logo</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffbe0"/><stop offset=".3" stop-color="#ffe066"/>
+      <stop offset=".58" stop-color="#ffb300"/><stop offset=".8" stop-color="#ffd54a"/>
+      <stop offset="1" stop-color="#c46a00"/>
+    </linearGradient>
+    <linearGradient id="goldR" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#ffb300"/><stop offset="1" stop-color="#8a4a00"/>
+    </linearGradient>
+    <radialGradient id="disc" cx=".5" cy=".38" r=".7">
+      <stop offset="0" stop-color="#c8173a"/><stop offset=".55" stop-color="#7a0f22"/><stop offset="1" stop-color="#3d0612"/>
+    </radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset=".55" stop-color="#ffb300" stop-opacity=".45"/><stop offset="1" stop-color="#ffb300" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="120" r="118" fill="url(#glow)"/>
+  <path fill="url(#gold)" opacity=".9" d="M120.0 4.0L115.3 36.1L124.7 36.1ZM138.1 17.6L131.1 36.7L138.0 38.0ZM159.7 11.0L144.3 39.6L153.1 42.8ZM172.0 29.9L158.9 45.6L165.0 49.1ZM194.6 31.1L170.3 52.7L177.5 58.8ZM199.7 53.2L182.0 63.4L186.6 68.7ZM220.5 62.0L190.3 74.0L195.0 82.1ZM217.7 84.4L197.7 88.0L200.1 94.6ZM234.2 99.9L201.8 100.8L203.4 110.1ZM224.0 120.0L203.9 116.5L203.9 123.5ZM234.2 140.1L203.4 129.9L201.8 139.2ZM217.7 155.6L200.1 145.4L197.7 152.0ZM220.5 178.0L195.0 157.9L190.3 166.0ZM199.7 186.8L186.6 171.3L182.0 176.6ZM194.6 208.9L177.5 181.2L170.3 187.3ZM172.0 210.1L165.0 190.9L158.9 194.4ZM159.7 229.0L153.1 197.2L144.3 200.4ZM138.1 222.4L138.0 202.0L131.1 203.3ZM120.0 236.0L124.7 203.9L115.3 203.9ZM101.9 222.4L108.9 203.3L102.0 202.0ZM80.3 229.0L95.7 200.4L86.9 197.2ZM68.0 210.1L81.1 194.4L75.0 190.9ZM45.4 208.9L69.7 187.3L62.5 181.2ZM40.3 186.8L58.0 176.6L53.4 171.3ZM19.5 178.0L49.7 166.0L45.0 157.9ZM22.3 155.6L42.3 152.0L39.9 145.4ZM5.8 140.1L38.2 139.2L36.6 129.9ZM16.0 120.0L36.1 123.5L36.1 116.5ZM5.8 99.9L36.6 110.1L38.2 100.8ZM22.3 84.4L39.9 94.6L42.3 88.0ZM19.5 62.0L45.0 82.1L49.7 74.0ZM40.3 53.2L53.4 68.7L58.0 63.4ZM45.4 31.1L62.5 58.8L69.7 52.7ZM68.0 29.9L75.0 49.1L81.1 45.6ZM80.3 11.0L86.9 42.8L95.7 39.6ZM101.9 17.6L102.0 38.0L108.9 36.7Z"/>
+  <path fill="url(#gold)" stroke="#9a4d00" stroke-width=".8" d="M123.0 44.1Q125.2 28.1 139.1 23.9Q150.3 33.1 146.3 48.7ZM151.8 51.0Q160.0 37.1 174.4 38.5Q181.3 51.4 171.6 64.2ZM175.8 68.4Q188.6 58.7 201.5 65.6Q202.9 80.0 189.0 88.2ZM191.3 93.7Q206.9 89.7 216.1 100.9Q211.9 114.8 195.9 117.0ZM195.9 123.0Q211.9 125.2 216.1 139.1Q206.9 150.3 191.3 146.3ZM189.0 151.8Q202.9 160.0 201.5 174.4Q188.6 181.3 175.8 171.6ZM171.6 175.8Q181.3 188.6 174.4 201.5Q160.0 202.9 151.8 189.0ZM146.3 191.3Q150.3 206.9 139.1 216.1Q125.2 211.9 123.0 195.9ZM117.0 195.9Q114.8 211.9 100.9 216.1Q89.7 206.9 93.7 191.3ZM88.2 189.0Q80.0 202.9 65.6 201.5Q58.7 188.6 68.4 175.8ZM64.2 171.6Q51.4 181.3 38.5 174.4Q37.1 160.0 51.0 151.8ZM48.7 146.3Q33.1 150.3 23.9 139.1Q28.1 125.2 44.1 123.0ZM44.1 117.0Q28.1 114.8 23.9 100.9Q33.1 89.7 48.7 93.7ZM51.0 88.2Q37.1 80.0 38.5 65.6Q51.4 58.7 64.2 68.4ZM68.4 64.2Q58.7 51.4 65.6 38.5Q80.0 37.1 88.2 51.0ZM93.7 48.7Q89.7 33.1 100.9 23.9Q114.8 28.1 117.0 44.1Z"/>
+  <path stroke="#8a2a10" stroke-width="1" opacity=".6" d="M135.6 41.5L138.1 28.8M164.4 53.5L171.7 42.7M186.5 75.6L197.3 68.3M198.5 104.4L211.2 101.9M198.5 135.6L211.2 138.1M186.5 164.4L197.3 171.7M164.4 186.5L171.7 197.3M135.6 198.5L138.1 211.2M104.4 198.5L101.9 211.2M75.6 186.5L68.3 197.3M53.5 164.4L42.7 171.7M41.5 135.6L28.8 138.1M41.5 104.4L28.8 101.9M53.5 75.6L42.7 68.3M75.6 53.5L68.3 42.7M104.4 41.5L101.9 28.8"/>
+  <circle cx="120" cy="120" r="79" fill="url(#gold)"/>
+  <circle cx="120" cy="120" r="73" fill="url(#goldR)"/>
+  <circle cx="120" cy="120" r="69" fill="url(#disc)"/>
+  <circle cx="120" cy="120" r="63" fill="none" stroke="#ffd54a" stroke-width=".8" opacity=".7"/>
+  <g fill="#ffe066" opacity=".85"><circle cx="120.0" cy="62.0" r="1.5"/><circle cx="133.4" cy="63.6" r="1.5"/><circle cx="146.0" cy="68.2" r="1.5"/><circle cx="157.3" cy="75.6" r="1.5"/><circle cx="166.5" cy="85.4" r="1.5"/><circle cx="173.3" cy="97.0" r="1.5"/><circle cx="177.1" cy="109.9" r="1.5"/><circle cx="177.9" cy="123.4" r="1.5"/><circle cx="175.6" cy="136.6" r="1.5"/><circle cx="170.2" cy="149.0" r="1.5"/><circle cx="162.2" cy="159.8" r="1.5"/><circle cx="151.9" cy="168.5" r="1.5"/><circle cx="139.8" cy="174.5" r="1.5"/><circle cx="126.7" cy="177.6" r="1.5"/><circle cx="113.3" cy="177.6" r="1.5"/><circle cx="100.2" cy="174.5" r="1.5"/><circle cx="88.1" cy="168.5" r="1.5"/><circle cx="77.8" cy="159.8" r="1.5"/><circle cx="69.8" cy="149.0" r="1.5"/><circle cx="64.4" cy="136.6" r="1.5"/><circle cx="62.1" cy="123.4" r="1.5"/><circle cx="62.9" cy="109.9" r="1.5"/><circle cx="66.7" cy="97.0" r="1.5"/><circle cx="73.5" cy="85.4" r="1.5"/><circle cx="82.7" cy="75.6" r="1.5"/><circle cx="94.0" cy="68.2" r="1.5"/><circle cx="106.6" cy="63.6" r="1.5"/></g>
+  <path d="M120 66c6 7 7 12 0 18c-7-6-6-11 0-18z" fill="url(#gold)"/>
+  <path d="M120 73c2.5 3 2.8 5.5 0 8c-2.8-2.5-2.5-5 0-8z" fill="#c8173a"/>
+  <path d="M106 87h28c-2 5-7 7-14 7s-12-2-14-7z" fill="url(#gold)"/>
+  <text x="120" y="138" text-anchor="middle" font-family="Cinzel, 'Perpetua Titling MT', 'Trajan Pro', Georgia, serif" font-weight="700" font-size="44" letter-spacing="1" fill="url(#gold)" stroke="#5a1000" stroke-width=".6">NS</text>
+  <text x="120" y="156" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-weight="700" font-size="10.5" letter-spacing="3.5" fill="#ffe7a0">GURUJI</text>
+  <path d="M96 166q24 14 48 0q-10 8-24 8t-24-8zM108 165q12-10 24 0q-12 5-24 0z" fill="url(#gold)"/>
+</svg>

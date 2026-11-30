@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 24">
+  <!-- Ornamental gold divider: fading lines, small diamonds and a lotus-star in the middle -->
+  <defs>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#e2b04a" stop-opacity="0"/><stop offset="1" stop-color="#e2b04a"/></linearGradient>
+    <linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#e2b04a"/><stop offset="1" stop-color="#e2b04a" stop-opacity="0"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1b8"/><stop offset=".5" stop-color="#e2b04a"/><stop offset="1" stop-color="#9a6a1c"/></linearGradient>
+  </defs>
+  <rect x="4" y="11.5" width="88" height="1" fill="url(#l)"/>
+  <rect x="148" y="11.5" width="88" height="1" fill="url(#r)"/>
+  <path d="M96 12l4-4 4 4-4 4z M136 12l4-4 4 4-4 4z" fill="url(#g)"/>
+  <path d="M120 1l3.2 7.8L131 12l-7.8 3.2L120 23l-3.2-7.8L109 12l7.8-3.2z" fill="url(#g)"/>
+  <circle cx="120" cy="12" r="2.4" fill="#0a0f2c"/>
+</svg>
