@@ -118,8 +118,8 @@ html:not([lang="en"]) .eyebrow { letter-spacing: .06em; font-family: inherit; fo
 .site-header.scrolled { background: rgba(26, 5, 20, .95); box-shadow: 0 10px 30px rgba(0, 0, 0, .4); }
 .header-row { display: flex; align-items: center; justify-content: space-between; min-height: 78px; gap: 18px; }
 .brand { display: flex; align-items: center; gap: 12px; }
-.brand img { width: 64px; height: 64px; filter: drop-shadow(0 0 14px rgba(255, 179, 0, .55)); transition: transform .8s; }
-.brand:hover img { transform: rotate(-12deg) scale(1.05); }
+.brand img { width: 66px; height: 66px; filter: drop-shadow(0 0 12px rgba(255, 179, 0, .5)); transition: transform .8s; }
+.brand:hover img { transform: scale(1.06); }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
 .brand-name { font-family: var(--serif); font-weight: 700; font-size: 1.3rem; letter-spacing: .05em; background: var(--metal); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .brand-sub { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: #ffb74d; font-weight: 600; }
