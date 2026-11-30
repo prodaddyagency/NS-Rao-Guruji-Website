@@ -1,0 +1,2 @@
+main.js = language switch (English / Kannada / Telugu text is here), mobile menu, photo viewer, WhatsApp buttons and form, star sky, clickjacking protection.
+  
