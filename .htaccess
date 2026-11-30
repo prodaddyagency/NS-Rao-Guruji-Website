@@ -1,0 +1,78 @@
+# =========================================================
+# Pandith NS Rao Guruji: security + speed rules for Hostinger (Apache / LiteSpeed)
+# =========================================================
+
+# --- Do not list folder contents, do not reveal server details ---
+Options -Indexes -MultiViews
+ServerSignature Off
+
+# --- Force HTTPS and one address (no "www") ---
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://pandithnsraoguruji.com%{REQUEST_URI} [L,R=301]
+
+# --- Allow only normal page requests (GET/HEAD); the site has no server-side forms ---
+RewriteCond %{REQUEST_METHOD} !^(GET|HEAD)$
+RewriteRule .* - [F]
+
+# --- Block hidden files (.git, .env, .htaccess) and backup/source files ---
+RewriteRule (^|/)\.(?!well-known/) - [F]
+<FilesMatch "\.(bak|old|orig|save|swp|sql|log|ini|sh|md|py|zip|tar|gz|rar|7z|env|json|yml|yaml|conf|config|lock|dist)$">
+  Require all denied
+</FilesMatch>
+
+# --- Block common attack probes (this is a static site: no PHP, no WordPress) ---
+RewriteRule \.php$ - [F,NC]
+RewriteRule ^(wp-admin|wp-login|wp-content|wp-includes|xmlrpc|phpmyadmin|cgi-bin)(/|$) - [F,NC]
+RewriteCond %{QUERY_STRING} (<|%3C).*script.*(>|%3E) [NC,OR]
+RewriteCond %{QUERY_STRING} (\.\./|%2e%2e%2f) [NC,OR]
+RewriteCond %{QUERY_STRING} (union.*select|concat\(|base64_) [NC]
+RewriteRule .* - [F]
+
+# --- Hotlink protection: other websites can not embed our photos (search engines and social previews still can) ---
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{HTTP_REFERER} !^https?://(www\.)?pandithnsraoguruji\.com/ [NC]
+RewriteCond %{HTTP_REFERER} !(google|bing|facebook|whatsapp|instagram|twitter|x)\. [NC]
+RewriteRule \.(webp|jpg|jpeg|png)$ - [F,NC]
+
+# --- Block empty or known bad scanner user-agents ---
+RewriteCond %{HTTP_USER_AGENT} ^$ [OR]
+RewriteCond %{HTTP_USER_AGENT} (sqlmap|nikto|nmap|masscan|zgrab|acunetix|nessus|wpscan|dirbuster|gobuster) [NC]
+RewriteRule .* - [F]
+
+# --- Custom error page ---
+ErrorDocument 404 /404.html
+ErrorDocument 403 /404.html
+
+<IfModule mod_headers.c>
+  # Browser security headers
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Cross-Origin-Resource-Policy "same-site"
+  Header always set X-Permitted-Cross-Domain-Policies "none"
+  Header always set X-XSS-Protection "0"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com https://maps.google.com; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+  Header always unset X-Powered-By
+  Header unset X-Powered-By
+
+  # Cache images/css/js for 30 days, pages for a short time
+  <FilesMatch "\.(webp|svg|png|jpg|css|js|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=600"
+  </FilesMatch>
+</IfModule>
+
+# --- Compress text files ---
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml text/plain application/xml
+</IfModule>
+
+AddType image/webp .webp
+AddType image/svg+xml .svg
