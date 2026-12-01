@@ -247,7 +247,8 @@
     var stars = [], W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
     var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var build = function () {
-      W = window.innerWidth; H = window.innerHeight;
+      // use the visible width (not innerWidth): on phones innerWidth can be wider than the screen
+      W = document.documentElement.clientWidth; H = window.innerHeight;
       sky.width = W * dpr; sky.height = H * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       var n = Math.round(W * H / 9000);
