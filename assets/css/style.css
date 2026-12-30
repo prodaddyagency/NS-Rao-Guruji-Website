@@ -585,3 +585,8 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .cta-num { font-size: 1.15rem; letter-spacing: .03em; }
   .cta-num::before { content: none; }
 }
+
+/* ProDaddy Agency credit line (footer) */
+.pd-credit { margin: 16px 0 0; padding-bottom: 6px; text-align: center; font-size: 13px; line-height: 1.7; opacity: .85; }
+.pd-credit a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.pd-credit a.pd-url { font-weight: 500; text-decoration: none; letter-spacing: .3px; }
